@@ -1,0 +1,12 @@
+{
+  "name": "portarena",
+  "version": "1.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/start.mjs",
+    "moderate": "node --env-file-if-exists=.env server/moderate.mjs"
+  }
+}

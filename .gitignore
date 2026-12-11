@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+/var/
+node_modules/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+/apkvision.org-clone/
+/quiverlauncher.com-clone/

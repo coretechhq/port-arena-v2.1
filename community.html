@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community — PortArena</title>
+  <meta name="description" content="Discover community game ports, discussions and members.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fff'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23000'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/community.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">▶</span><span>Port<b>Arena</b></span></a>
+    <nav>
+      <a href="index.html#top-rated">Top rated</a>
+      <a class="pc-nav" href="pc.html">PC</a>
+      <a class="community-nav" href="community.html" aria-current="page">Community</a>
+      <a href="index.html#catalog">Browse</a>
+    </nav>
+    <button class="search-open" id="search-open" type="button" aria-haspopup="dialog" aria-keyshortcuts="/ Control+K Meta+K">
+      <span class="so-icon" aria-hidden="true">⌕</span>
+      <span class="so-text">Search ports, developers, genres…</span>
+      <kbd aria-hidden="true">/</kbd>
+    </button>
+  </header>
+
+  <main class="community" id="community"><p class="loading" role="status">Loading community…</p></main>
+
+  <footer class="footer">
+    <div class="credits">
+      <p><a href="privacy.html">Privacy policy</a></p>
+      <p>Port credits: <a href="https://apkvision.org/ports/" target="_blank" rel="noopener">APKVision.org</a></p>
+      <p>Supporter: <a href="https://youtube.com/@shadowx-w1o" target="_blank" rel="noopener">@shadowx-w1o on YouTube</a></p>
+      <p>License: &copy; PortArena. All rights reserved.</p>
+      <p>Made by PortArena <a class="x-link" href="https://x.com/coretechhq" target="_blank" rel="noopener noreferrer" aria-label="PortArena on X" title="Follow on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/community-ui.js"></script>
+  <script src="js/community.js"></script>
+</body>
+</html>

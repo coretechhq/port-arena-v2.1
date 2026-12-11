@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PortArena PC — PC ports, recomps and source ports</title>
+  <meta name="description" content="Browse PC ports, recompiles, source ports and recreations of classic games, with platform, version and release details.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fff'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23000'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pc.css">
+</head>
+<body class="page-pc">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">▶</span><span>Port<b>Arena</b></span></a>
+    <nav aria-label="Site navigation">
+      <a class="pc-nav" href="pc.html" aria-current="page">PC</a>
+      <a class="community-nav" href="community.html">Community</a>
+      <a href="index.html#catalog">Android</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="pc-browse">
+      <section class="pc-hero" id="pc-hero" aria-label="Featured PC port"></section>
+
+      <nav class="pc-tabs" id="pc-kinds" aria-label="Type"></nav>
+
+      <div class="pc-filters">
+        <button class="pc-toggle" id="pc-easy" type="button" aria-pressed="false">Easy setup <small></small></button>
+        <div class="pc-selects">
+          <select id="pc-platform" class="sort" aria-label="Platform"></select>
+          <select id="pc-sort" class="sort" aria-label="Sort PC ports">
+            <option value="newest">Latest releases</option>
+            <option value="name">A → Z</option>
+            <option value="game">By original game</option>
+          </select>
+        </div>
+      </div>
+
+      <section class="section" id="pc-catalog">
+        <div class="section-head">
+          <h2 id="pc-heading">All PC ports <span id="pc-count"></span></h2>
+        </div>
+        <div class="pc-grid" id="pc-list"></div>
+        <div class="more"><button class="btn ghost" id="pc-more" type="button">Show more</button></div>
+      </section>
+
+      <section class="pc-types" aria-label="About PC entry types">
+        <div class="panel">
+          <h2>What the types mean</h2>
+          <dl class="pc-defs">
+            <dt>Port</dt><dd>A native PC build of a game that was first released on another system.</dd>
+            <dt>Recomp</dt><dd>A recompilation that runs the original game code on a new platform.</dd>
+            <dt>Source port</dt><dd>An open-source engine that needs the original game data to play.</dd>
+            <dt>Recreation</dt><dd>A new implementation of a game built from scratch.</dd>
+          </dl>
+        </div>
+        <div class="panel">
+          <h2>Before you install</h2>
+          <p class="muted">Many ports need the original game files, which you must own. This page lists ports and their details only; game files are not hosted here. Check each entry's version and platforms before installing.</p>
+        </div>
+      </section>
+    </div>
+    <div id="pc-detail" hidden></div>
+  </main>
+
+  <footer class="footer">
+    <div class="credits">
+      <p>Port credits: <a href="https://apkvision.org/ports/" target="_blank" rel="noopener">APKVision.org</a></p>
+      <p>Supporter: <a href="https://youtube.com/@shadowx-w1o" target="_blank" rel="noopener">@shadowx-w1o on YouTube</a></p>
+      <p>License: &copy; PortArena. All rights reserved.</p>
+      <p>Made by PortArena <a class="x-link" href="https://x.com/coretechhq" target="_blank" rel="noopener noreferrer" aria-label="PortArena on X" title="Follow on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/pc.js"></script>
+</body>
+</html>
